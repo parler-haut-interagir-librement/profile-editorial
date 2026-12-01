@@ -35,7 +35,7 @@ latest published minor version.
 
 ## `phil/content-warnings-bundle` — warnings readers control
 
-- **Constraint:** `^0.1`. **Brings:** `phil/content-warnings`.
+- **Constraint:** `^0.2`. **Brings:** `phil/content-warnings`.
 - **Role:** a catalogue of warning themes from configuration, in six languages; warnings on any entity; content folded
   or hidden as each reader chooses.
 - **Adds:** the column type `phil_content_warnings`, the fields `ContentWarningsType` and `WarningPreferencesType`, the
@@ -45,7 +45,7 @@ latest published minor version.
 
 ## `phil/structured-data-bundle` — what search engines read
 
-- **Constraint:** `^0.1`. **Brings:** `phil/structured-data`, `phil/indexing-consent`, `phil/url`.
+- **Constraint:** `^0.1.2`. **Brings:** `phil/structured-data`, `phil/indexing-consent`, `phil/url`.
 - **Role:** one schema.org graph per page, fed by the configuration, the packages and the templates, merged by `@id`,
   checked and printed safely as JSON-LD; a page withdrawn from search engines prints none.
 - **Adds:** the configuration `phil_structured_data`, the Twig functions `structured_data()`, `structured_data_add()`

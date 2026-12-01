@@ -36,7 +36,7 @@ version mineure publiée.
 
 ## `phil/content-warnings-bundle` — des avertissements que les lecteurs contrôlent
 
-- **Contrainte :** `^0.1`. **Apporte :** `phil/content-warnings`.
+- **Contrainte :** `^0.2`. **Apporte :** `phil/content-warnings`.
 - **Rôle :** un catalogue de thèmes d'avertissement tiré de la configuration, en six langues ; des avertissements sur
   n'importe quelle entité ; un contenu replié ou masqué selon le choix de chaque lecteur.
 - **Ajoute :** le type de colonne `phil_content_warnings`, les champs `ContentWarningsType` et
@@ -47,7 +47,7 @@ version mineure publiée.
 
 ## `phil/structured-data-bundle` — ce que lisent les moteurs de recherche
 
-- **Contrainte :** `^0.1`. **Apporte :** `phil/structured-data`, `phil/indexing-consent`, `phil/url`.
+- **Contrainte :** `^0.1.2`. **Apporte :** `phil/structured-data`, `phil/indexing-consent`, `phil/url`.
 - **Rôle :** un graphe schema.org par page, alimenté par la configuration, les paquets et les gabarits, fusionné par
   `@id`, vérifié et imprimé de façon sûre en JSON-LD ; une page retirée des moteurs de recherche n'en imprime aucun.
 - **Ajoute :** la configuration `phil_structured_data`, les fonctions Twig `structured_data()`, `structured_data_add()`
