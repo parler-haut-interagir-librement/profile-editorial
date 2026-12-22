@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=9a7ea6973fa8322b06b293da89b0fc0f41a7a23565d19b725a3394c4708312e2 -->
+<!-- phil-dev source-sha256=36f6fb71a65179e7f385bc0db145240ab9f71c25aac60b7d259aac9f96116b4d -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/profile-editorial` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-22
+
+### Sécurité
+
+- Exige `phil/content-warnings-bundle` 0.2.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont
+  plus acceptées.
+- Exige `phil/markup-bundle` 0.1.7-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/structured-data-bundle` 0.2.1-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont
+  plus acceptées.
 
 ## 0.1.3-alpha - 2026-12-16
 
